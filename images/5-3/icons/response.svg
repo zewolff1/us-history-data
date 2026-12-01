@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 498 332" width="498" height="332">
+<rect width="498" height="332" fill="#e2d3a8"/>
+<g fill="none" stroke="#5a4630" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M249 62v200"/><path d="M185 266h128"/><circle cx="249" cy="56" r="10" fill="#5a4630"/>
+<path d="M120 92l258-24"/>
+<path d="M120 92l-52 90h104z"/><path d="M378 68l-52 90h104z"/>
+<path d="M68 182a52 26 0 0 0 104 0"/><path d="M326 158a52 26 0 0 0 104 0"/>
+</g>
+<text x="249" y="312" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#5a4630">ENOUGH?</text>
+</svg>
