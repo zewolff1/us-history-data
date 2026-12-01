@@ -134,7 +134,12 @@
     {
       "type": "short_answer",
       "prompt": "How do new technologies affect cutlure? How do people react to these changes differently based on why do these different reactions occur?\nFor example, something like AI or Social Media has had effects on culture that its inventors may not have predicted. Some people have embraced them and some people haven't.",
-      "sampleAnswer": ""
+      "sampleAnswer": "",
+      "skill": "Reasoning; Writing Clarity",
+      "skills": [
+        "Reasoning",
+        "Writing Clarity"
+      ]
     }
   ]
 }

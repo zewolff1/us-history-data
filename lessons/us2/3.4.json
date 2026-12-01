@@ -148,7 +148,12 @@
     {
       "type": "short_answer",
       "prompt": "If the government is creating a new law, why do you think it is important that citizens support the law?",
-      "sampleAnswer": ""
+      "sampleAnswer": "",
+      "skill": "Reasoning; Writing Clarity",
+      "skills": [
+        "Reasoning",
+        "Writing Clarity"
+      ]
     }
   ]
 }
