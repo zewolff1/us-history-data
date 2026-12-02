@@ -8,17 +8,17 @@
   "objectives": [
     {
       "id": "3-2-o1",
-      "text": "",
+      "text": "Explain the causes of the Tulsa Massacre and the role racism played in it.",
       "inquiry": "inq2"
     },
     {
       "id": "3-2-o2",
-      "text": "",
+      "text": "Explain why Greenwood, a thriving Black-owned community, was important.",
       "inquiry": "inq5"
     },
     {
       "id": "3-2-o3",
-      "text": "",
+      "text": "Describe the effects of the Tulsa Massacre and how they are felt today.",
       "inquiry": "inq2"
     }
   ],
@@ -88,10 +88,10 @@
     "steps": [
       {
         "id": "dn1",
-        "name": "",
-        "directions": "",
-        "question": "",
-        "group": "",
+        "name": "Do Now",
+        "directions": "Answer in your own words. There is no wrong answer to start with.",
+        "question": "What does it mean for a community to be self-sufficient? Name two things a community needs to be self-sufficient.",
+        "group": "Do Now",
         "objectiveIds": [
           "3-2-o2"
         ]
@@ -99,11 +99,11 @@
       {
         "id": "v1",
         "name": "History Channel",
-        "directions": "",
+        "directions": "Watch the video about the Tulsa Massacre.",
         "sources": [
           "History Channel"
         ],
-        "group": "",
+        "group": "What Happened",
         "objectiveIds": [
           "3-2-o1",
           "3-2-o3"
@@ -111,12 +111,12 @@
       },
       {
         "id": "r1",
-        "name": "Comic",
-        "directions": "",
+        "name": "The Comic",
+        "directions": "Read the comic about what happened in Tulsa in 1921.",
         "sources": [
           "Comic"
         ],
-        "group": "",
+        "group": "What Happened",
         "objectiveIds": [
           "3-2-o1",
           "3-2-o3"
@@ -124,12 +124,12 @@
       },
       {
         "id": "i1",
-        "name": "Real Photos",
-        "directions": "",
+        "name": "The Effects",
+        "directions": "Look at the photos. What were the effects of the attacks?",
         "sources": [
           "Real Photos"
         ],
-        "group": "",
+        "group": "What Happened",
         "objectiveIds": [
           "3-2-o3"
         ]
@@ -137,11 +137,11 @@
       {
         "id": "v2",
         "name": "Watchmen",
-        "directions": "",
+        "directions": "Watch the video about Black Wall Street and the massacre.",
         "sources": [
           "Watchmen"
         ],
-        "group": "",
+        "group": "What Happened",
         "objectiveIds": [
           "3-2-o1",
           "3-2-o2"
@@ -149,45 +149,45 @@
       },
       {
         "id": "as1",
-        "name": "",
-        "directions": "",
+        "name": "Linked to Racism",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
         "question": "How do you know these events were linked to racism? Give specific examples.",
         "assessment": {
           "part": 1,
           "of": 3,
           "title": "Discussion Questions"
         },
-        "group": "",
+        "group": "Discussion Questions",
         "objectiveIds": [
           "3-2-o1"
         ]
       },
       {
         "id": "as2",
-        "name": "",
-        "directions": "",
+        "name": "A Thriving Community",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
         "question": "This section of Tulsa was a thriving, Black-owned community. Why is this important?",
         "assessment": {
           "part": 2,
           "of": 3,
           "title": "Discussion Questions"
         },
-        "group": "",
+        "group": "Discussion Questions",
         "objectiveIds": [
           "3-2-o2"
         ]
       },
       {
         "id": "as3",
-        "name": "",
-        "directions": "",
+        "name": "Effects Today",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
         "question": "How do you think these impacts are felt on people today?",
         "assessment": {
           "part": 3,
           "of": 3,
           "title": "Discussion Questions"
         },
-        "group": "",
+        "group": "Discussion Questions",
         "last": true,
         "objectiveIds": [
           "3-2-o3"
