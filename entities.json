@@ -1839,5 +1839,14 @@
     "actions": [
       "Chicago gang boss and the most famous Prohibition-era gangster, who made millions from bootlegging and was finally convicted of tax evasion in 1931."
     ]
+  },
+  {
+    "id": "e179",
+    "name": "Liberty Bond",
+    "category": "Topic",
+    "definition": "",
+    "actions": [
+      "A war bond was a government debt security sold to citizens and institutions to finance military operations during wartime without sharply raising taxes. Buyers loaned money to the government and were promised repayment of the principal plus interest after a set period."
+    ]
   }
 ]
