@@ -20,13 +20,6 @@
   ],
   "readings": [
     {
-      "title": "Black Wall Street",
-      "source": "The Atlantic",
-      "text": "## THIS IS ALL TRUE:\n\nIn 1921, about 11,000 Black residents lived in the neighborhood of Greenwood, north of the Frisco railroad tracks in Tulsa. It was self-contained and self-sufficient: Black-owned grocery stores, banks, libraries, hotels, movie theatres, and more lined the neighborhood's main thoroughfare, Greenwood Avenue.\n\nIt was a thriving commercial district. And as much as it could be, it was also a safe space.\n\n## This is true as well:\n\nIn the period from 1911 to 1921, 23 Black Oklahomans were lynched by White mobs. As part of the Jim Crow South, Tulsa was highly segregated, its Black voters suppressed and Black residents scapegoated. A sense of frontier lawlessness lingered across the state: In Tulsa, a vigilante group calling themselves the Knights of Liberty had for years been ambushing and forcibly exiling anyone they considered a radical. In 1920, a mob of hundreds of White Tulsans stormed the county courthouse to take a White prisoner into their own hands; they lynched him that night, facing almost no interference from the police.\n\nIn the following days, Tulsa's police chief called the lynching \"of real benefit to Tulsa and the vicinity.\"\n\nGreenwood residents knew this to be true: If the Tulsa police were not going to protect White residents, no one was going to protect Black Tulsans.\n\nIf the Tulsa police were not going to protect White residents, no one was going to protect Black Tulsans.\n\nThe events depicted below, to the knowledge of historians and survivors, are all true. They comprise one of the worst instances of mass racial violence in American history. Keep reading after the graphics to learn more about what happened next.",
-      "image": "https://www.pbs.org/wgbh/americanexperience/media/filer_public_thumbnails/filer_public/16/39/16396f1d-b4f4-4617-9ed0-4a2a0c2c6929/t-town-black-wall-street-greenwood-illustration.jpg__2000x922_q85_crop_subsampling-2.jpg",
-      "_order": 0
-    },
-    {
       "title": "Comic",
       "source": "The Atlantic",
       "image": "https://cdn.theatlantic.com/assets/marketing/prod/images/2019/11/Watchmen_Atlantic_Tulsa_003_02.jpg",
@@ -86,12 +79,11 @@
   "walkthrough": {
     "steps": [
       {
-        "id": "r1",
-        "name": "Black Wall Street",
-        "directions": "Read about Greenwood and what happened in Tulsa in 1921. Then read the comic.",
+        "id": "v1",
+        "name": "History Channel",
+        "directions": "Watch the video about the Tulsa Massacre.",
         "sources": [
-          "Black Wall Street",
-          "Comic"
+          "History Channel"
         ],
         "group": "What Happened",
         "objectiveIds": [
@@ -99,12 +91,11 @@
         ]
       },
       {
-        "id": "v1",
-        "name": "Videos",
-        "directions": "Watch the videos about the Tulsa Massacre.",
+        "id": "r1",
+        "name": "The Comic",
+        "directions": "Read the comic about what happened in Tulsa in 1921.",
         "sources": [
-          "History Channel",
-          "Watchmen"
+          "Comic"
         ],
         "group": "What Happened",
         "objectiveIds": [
@@ -124,13 +115,25 @@
         ]
       },
       {
+        "id": "v2",
+        "name": "Watchmen",
+        "directions": "Watch the video about Black Wall Street and the massacre.",
+        "sources": [
+          "Watchmen"
+        ],
+        "group": "What Happened",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
         "id": "as1",
         "name": "Linked to Racism",
         "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
         "question": "How do you know these events were linked to racism? Give specific examples.",
         "assessment": {
           "part": 1,
-          "of": 4,
+          "of": 3,
           "title": "Discussion Questions"
         },
         "group": "Discussion Questions",
@@ -145,7 +148,7 @@
         "question": "This section of Tulsa was a thriving, Black-owned community. Why is this important?",
         "assessment": {
           "part": 2,
-          "of": 4,
+          "of": 3,
           "title": "Discussion Questions"
         },
         "group": "Discussion Questions",
@@ -157,25 +160,10 @@
         "id": "as3",
         "name": "Effects Today",
         "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
-        "question": "How does this affect people today?",
+        "question": "How do you think these impacts are felt on people today?",
         "assessment": {
           "part": 3,
-          "of": 4,
-          "title": "Discussion Questions"
-        },
-        "group": "Discussion Questions",
-        "objectiveIds": [
-          "3-2-o1"
-        ]
-      },
-      {
-        "id": "as4",
-        "name": "Why Learn About This",
-        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
-        "question": "Why is this important to learn about?",
-        "assessment": {
-          "part": 4,
-          "of": 4,
+          "of": 3,
           "title": "Discussion Questions"
         },
         "group": "Discussion Questions",
