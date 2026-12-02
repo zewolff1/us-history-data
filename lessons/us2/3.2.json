@@ -8,7 +8,18 @@
   "objectives": [
     {
       "id": "3-2-o1",
-      "text": "Describe the causes and effects of the Tulsa Massacre"
+      "text": "Explain the causes of the Tulsa Massacre and the role racism played in it.",
+      "inquiry": "inq2"
+    },
+    {
+      "id": "3-2-o2",
+      "text": "Explain why Greenwood, a thriving Black-owned community, was important.",
+      "inquiry": "inq5"
+    },
+    {
+      "id": "3-2-o3",
+      "text": "Describe the effects of the Tulsa Massacre and how they are felt today.",
+      "inquiry": "inq2"
     }
   ],
   "inquiryFocus": [
@@ -77,6 +88,16 @@
   "walkthrough": {
     "steps": [
       {
+        "id": "dn1",
+        "name": "Do Now",
+        "directions": "Answer in your own words. There is no wrong answer to start with.",
+        "question": "What does it mean for a community to be self-sufficient? Name two things a community needs to be self-sufficient.",
+        "group": "Do Now",
+        "objectiveIds": [
+          "3-2-o2"
+        ]
+      },
+      {
         "id": "v1",
         "name": "History Channel",
         "directions": "Watch the video about the Tulsa Massacre.",
@@ -85,7 +106,8 @@
         ],
         "group": "What Happened",
         "objectiveIds": [
-          "3-2-o1"
+          "3-2-o1",
+          "3-2-o3"
         ]
       },
       {
@@ -97,7 +119,8 @@
         ],
         "group": "What Happened",
         "objectiveIds": [
-          "3-2-o1"
+          "3-2-o1",
+          "3-2-o3"
         ]
       },
       {
@@ -109,7 +132,7 @@
         ],
         "group": "What Happened",
         "objectiveIds": [
-          "3-2-o1"
+          "3-2-o3"
         ]
       },
       {
@@ -121,7 +144,8 @@
         ],
         "group": "What Happened",
         "objectiveIds": [
-          "3-2-o1"
+          "3-2-o1",
+          "3-2-o2"
         ]
       },
       {
@@ -151,7 +175,7 @@
         },
         "group": "Discussion Questions",
         "objectiveIds": [
-          "3-2-o1"
+          "3-2-o2"
         ]
       },
       {
@@ -167,7 +191,7 @@
         "group": "Discussion Questions",
         "last": true,
         "objectiveIds": [
-          "3-2-o1"
+          "3-2-o3"
         ]
       }
     ]
