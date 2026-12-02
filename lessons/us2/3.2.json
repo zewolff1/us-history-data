@@ -11,8 +11,6 @@
       "text": "Describe the causes and effects of the Tulsa Massacre"
     }
   ],
-  "notesLink": "https://docs.google.com/document/d/1ifl_Q-tdhCzvmlh6c0ibOalAq6YX21XeS1d9A4DFw_M/edit?tab=t.0#heading=h.1go87bcci1o",
-  "notesTitle": "Tulsa Massacre Notes",
   "inquiryFocus": [
     "inq2",
     "inq3",
@@ -23,8 +21,8 @@
       "title": "Comic",
       "source": "The Atlantic",
       "image": "https://cdn.theatlantic.com/assets/marketing/prod/images/2019/11/Watchmen_Atlantic_Tulsa_003_02.jpg",
-      "embedUrl": "https://www.theatlantic.com/sponsored/hbo-2019/the-massacre-of-black-wall-street/3217/",
-      "_order": 1
+      "_order": 1,
+      "newTabUrl": "https://www.theatlantic.com/sponsored/hbo-2019/the-massacre-of-black-wall-street/3217/"
     }
   ],
   "videos": [
