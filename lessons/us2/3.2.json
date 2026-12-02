@@ -82,5 +82,117 @@
       "link": "https://sites.google.com/nplainfield.org/us2sources/hexagon-matching",
       "linkLabel": "Hexagon Matching"
     }
+  ],
+  "walkthrough": {
+    "steps": [
+      {
+        "id": "r1",
+        "name": "Black Wall Street",
+        "directions": "Read about Greenwood and what happened in Tulsa in 1921. Then read the comic.",
+        "sources": [
+          "Black Wall Street",
+          "Comic"
+        ],
+        "group": "What Happened",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
+        "id": "v1",
+        "name": "Videos",
+        "directions": "Watch the videos about the Tulsa Massacre.",
+        "sources": [
+          "History Channel",
+          "Watchmen"
+        ],
+        "group": "What Happened",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
+        "id": "i1",
+        "name": "The Effects",
+        "directions": "Look at the photos. What were the effects of the attacks?",
+        "sources": [
+          "Real Photos"
+        ],
+        "group": "What Happened",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
+        "id": "as1",
+        "name": "Linked to Racism",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
+        "question": "How do you know these events were linked to racism? Give specific examples.",
+        "assessment": {
+          "part": 1,
+          "of": 4,
+          "title": "Discussion Questions"
+        },
+        "group": "Discussion Questions",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
+        "id": "as2",
+        "name": "A Thriving Community",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
+        "question": "This section of Tulsa was a thriving, Black-owned community. Why is this important?",
+        "assessment": {
+          "part": 2,
+          "of": 4,
+          "title": "Discussion Questions"
+        },
+        "group": "Discussion Questions",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
+        "id": "as3",
+        "name": "Effects Today",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
+        "question": "How does this affect people today?",
+        "assessment": {
+          "part": 3,
+          "of": 4,
+          "title": "Discussion Questions"
+        },
+        "group": "Discussion Questions",
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      },
+      {
+        "id": "as4",
+        "name": "Why Learn About This",
+        "directions": "Answer in your own words. Use what you learned in the readings, videos and photos.",
+        "question": "Why is this important to learn about?",
+        "assessment": {
+          "part": 4,
+          "of": 4,
+          "title": "Discussion Questions"
+        },
+        "group": "Discussion Questions",
+        "last": true,
+        "objectiveIds": [
+          "3-2-o1"
+        ]
+      }
+    ]
+  },
+  "noSheetAssessment": true,
+  "intro": [
+    {
+      "type": "title"
+    },
+    {
+      "type": "overview"
+    }
   ]
 }
