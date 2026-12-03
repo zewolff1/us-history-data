@@ -8,7 +8,8 @@
   "objectives": [
     {
       "id": "3-3-o1",
-      "text": "Describe how experiences of people influences art and culture"
+      "text": "Describe how experiences of people influences art and culture",
+      "inquiry": "inq2"
     }
   ],
   "inquiryFocus": [
@@ -39,10 +40,7 @@
       "text": "~ Although she feeds me bread of bitterness, // And sinks into my throat her tiger’s tooth, // Stealing my breath of life, I will confess // I love this cultured hell that tests my youth. // Her vigor flows like tides into my blood, // Giving me strength erect against her hate, // Her bigness sweeps my being like a flood. // Yet, as a rebel fronts a king in state, // I stand within her walls with not a shred // Of terror, malice, not a word of jeer. // Darkly I gaze into the days ahead, // And see her might and granite wonders there, // Beneath the touch of Time’s unerring hand, // Like priceless treasures sinking in the sand.",
       "image": "https://cdn.poetryfoundation.org/cdn-cgi/image/w=1982,h=1320,q=80/content/images/1fa9b990ac571094dc1d584f0c80f7436787afe6.jpeg",
       "set": "Literature",
-      "_order": 5,
-      "annotate": {
-        "explain": "required"
-      }
+      "_order": 5
     },
     {
       "title": "I, Too",
@@ -50,10 +48,7 @@
       "text": "~ I, too, sing America.\n\n~ I am the darker brother. // They send me to eat in the kitchen // When company comes, // But I laugh, // And eat well, // And grow strong.\n\n~ Tomorrow, // I’ll be at the table // When company comes. // Nobody’ll dare // Say to me, // “Eat in the kitchen,” // Then.\n\n~ Besides, // They’ll see how beautiful I am // And be ashamed—\n\n~ I, too, am America.",
       "image": "https://cdn.poetryfoundation.org/cdn-cgi/image/w=1982,h=1320,q=80/content/images/c2c81015bed3847a865051e1868d230e9bdca2fb.jpeg",
       "set": "Literature",
-      "_order": 7,
-      "annotate": {
-        "explain": "required"
-      }
+      "_order": 7
     }
   ],
   "images": [
@@ -250,24 +245,6 @@
       "_order": 19
     }
   ],
-  "presetLabels": [
-    {
-      "name": "Great Migration",
-      "color": null
-    },
-    {
-      "name": "Tulsa Massacre",
-      "color": null
-    },
-    {
-      "name": "Discrimination",
-      "color": null
-    },
-    {
-      "name": "Segregation",
-      "color": null
-    }
-  ],
   "walkthrough": {
     "steps": [
       {
@@ -275,7 +252,10 @@
         "name": "Do Now",
         "directions": "",
         "question": "How can art be influenced by the life experiences of the artists who made them? Think about movies, shows, comics, etc. and how they were influenced by current events or the artists lives",
-        "group": "Do Now"
+        "group": "Do Now",
+        "objectiveIds": [
+          "3-3-o1"
+        ]
       },
       {
         "id": "t1",
@@ -305,7 +285,10 @@
               "name": "Segregation"
             }
           ]
-        }
+        },
+        "objectiveIds": [
+          "3-3-o1"
+        ]
       },
       {
         "id": "a1",
@@ -340,7 +323,10 @@
             "Discrimination",
             "Segregation"
           ]
-        }
+        },
+        "objectiveIds": [
+          "3-3-o1"
+        ]
       },
       {
         "id": "p1",
@@ -350,7 +336,41 @@
           "America",
           "I, Too"
         ],
-        "group": "Poems"
+        "group": "Poems",
+        "objectiveIds": [
+          "3-3-o1"
+        ],
+        "evidence": {
+          "categories": [
+            "Great Migration",
+            "Tulsa Massacre",
+            "Discrimination",
+            "Segregation"
+          ],
+          "descriptions": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "lines": true,
+          "explain": "required",
+          "policy": true,
+          "text": {
+            "teacher": "",
+            "student": "",
+            "choose": "Choose a term first",
+            "which": "Which term does this relate to?",
+            "org": "Here is your evidence for each term. Click a quote to read your explanation.",
+            "placeholder": "Explain how it relates (required)",
+            "needWhy": "Write an explanation first",
+            "steps": [
+              "Click a line in the poem",
+              "Choose the term it relates to",
+              "Press Save evidence"
+            ]
+          }
+        }
       }
     ]
   }
