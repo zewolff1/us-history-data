@@ -273,7 +273,10 @@
           "single": true,
           "terms": [
             {
-              "name": "Great Migration"
+              "name": "Great Migration",
+              "sources": [
+                "Great Migration"
+              ]
             },
             {
               "name": "Tulsa Massacre",
