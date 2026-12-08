@@ -1,0 +1,23 @@
+{
+  "fascism": [
+    {
+      "lesson": "5-2",
+      "step": "an1",
+      "show": "orgF"
+    }
+  ],
+  "genocide": [
+    {
+      "lesson": "5-2",
+      "step": "an4",
+      "show": "orgS"
+    }
+  ],
+  "propaganda": [
+    {
+      "lesson": "5-5",
+      "step": "Propaganda Posters",
+      "show": "org"
+    }
+  ]
+}
