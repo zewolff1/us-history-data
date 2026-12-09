@@ -156,5 +156,42 @@
         "Writing Clarity"
       ]
     }
-  ]
+  ],
+  "walkthrough": {
+    "steps": [
+      {
+        "id": "w1",
+        "name": "Reasons for Prohibition",
+        "everyone": true,
+        "sources": [
+          "Prohibition of Alcohol",
+          "Many Reasons for Drinking",
+          "Alcohol in Culture",
+          "Occasions for Drinking",
+          "Effects of Drinking"
+        ]
+      },
+      {
+        "id": "w2",
+        "name": "Enforcement of Prohibition",
+        "everyone": true,
+        "sources": [
+          "Disposing of Alcohol",
+          "Raiding Lunch Room",
+          "Hiding a Flask",
+          "Homemade Alcohol",
+          "Bootleggers"
+        ]
+      },
+      {
+        "id": "w3",
+        "name": "Orgranized Crime",
+        "everyone": true,
+        "sources": [
+          "How Prohibition Put the ‘Organized’ in Organized Crime",
+          "How Prohibition Led to Organized Crime"
+        ]
+      }
+    ]
+  }
 }
