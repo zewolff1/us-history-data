@@ -199,44 +199,47 @@
         "analysis": {
           "fields": [
             {
-              "prompt": "Why did the US government make the decision to incarcerate Japanese Americans? What factors influenced that decision?",
+              "id": "Evidence: factors that led to the decision to incarcerate",
+              "prompt": "Select sentences as evidence of the factors that led to the decision to begin incarceration.",
               "paragraphs": [
                 1,
                 3,
                 4
-              ]
+              ],
+              "pickSentences": {
+                "min": 1
+              },
+              "recallLabel": "Your evidence"
             },
             {
-              "prompt": "How did the process of incarcerating Japanese Americans unfold?",
+              "id": "Why did the US government make the decision to incarcerate Japanese Americans? What factors influenced that decision?",
+              "prompt": "Use the factors you selected to create a claim describing why the government decided to incarcerate Japanese Americans.",
               "paragraphs": [
-                4,
-                5,
-                6
-              ]
+                1,
+                3,
+                4
+              ],
+              "recall": [
+                0
+              ],
+              "recallLabel": "Your claim"
             },
             {
-              "prompt": "Where were the incarceration camps located?",
+              "id": "Explain how the evidence backs up the claim",
+              "prompt": "Explain how the evidence backs up the claim.",
               "paragraphs": [
-                2,
-                6
-              ]
-            },
-            {
-              "prompt": "What was the experience of incarceration like for Japanese Americans?",
-              "paragraphs": [
-                5,
-                6
-              ]
-            },
-            {
-              "prompt": "How and why did incarceration end?",
-              "paragraphs": [
-                7,
-                8
+                1,
+                3,
+                4
+              ],
+              "recall": [
+                0,
+                1
               ]
             }
           ],
-          "oneAtATime": true
+          "oneAtATime": true,
+          "oneWord": "Step"
         },
         "sources": [
           "The Incarceration of Japanese Americans During World War II"
