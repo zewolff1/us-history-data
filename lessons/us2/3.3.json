@@ -322,6 +322,7 @@
         "group": "Artwork",
         "analysis": {
           "tag": true,
+          "approveTags": true,
           "single": true,
           "callLabel": "Label",
           "calls": [
@@ -329,8 +330,7 @@
             "Tulsa Massacre",
             "Discrimination",
             "Segregation"
-          ],
-          "approveTags": true
+          ]
         },
         "objectiveIds": [
           "3-3-o1"
