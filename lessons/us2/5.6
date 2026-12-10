@@ -255,31 +255,24 @@
         "sources": [
           "Gallery Walk Images"
         ],
-        "directions": "Directions: In the space below, record your observations, questions, and connections as you explore the Gallery Walk sources. Then answer the questions below based on what you find.",
+        "directions": "Directions: Look at each image and tag it with as many words or observations as you can. You can use a tag on more than one image. Then answer the question.",
         "analysis": {
           "fields": [
             {
-              "label": "Observations",
-              "prompt": "Record words that describe your observations of the incarceration of Japanese Americans during World War II."
+              "id": "Tags on each image",
+              "prompt": "Tag each image with as many words or observations as you can.",
+              "tagFiles": true,
+              "recallLabel": "Your tags"
             },
             {
-              "label": "Questions",
-              "prompt": "What questions do you have about these sources? What stories might be missing from them?"
-            },
-            {
-              "label": "Connections",
-              "prompt": "Choose an image that connects with a community you belong to or have learned about. How does the image connect to your community or the one you learned about?"
-            },
-            {
-              "prompt": "What did you learn from the Gallery Walk activity about the conditions in the incarceration camps? Did anything surprise you?"
-            },
-            {
-              "prompt": "What was daily life like for those who were incarcerated? What challenges did they face, and how did they respond to those challenges?"
-            },
-            {
-              "prompt": "How did incarcerees attempt to restore a sense of dignity and/or normalcy to their lives in the camps? Why do you think this was important to the incarcerees?"
+              "prompt": "What was daily life like for those who were incarcerated? What challenges did they face, and how did they respond to those challenges?",
+              "recall": [
+                0
+              ]
             }
-          ]
+          ],
+          "oneAtATime": true,
+          "oneWord": "Step"
         }
       },
       {
