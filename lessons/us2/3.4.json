@@ -276,9 +276,15 @@
         "analysis": {
           "tag": true,
           "single": true,
-          "callLabel": "Cause",
+          "callLabel": "Reason",
           "calls": [],
-          "noOrganizer": true
+          "noOrganizer": true,
+          "stance": [
+            "Support Prohibition",
+            "Against Prohibition"
+          ],
+          "stanceLabel": "Argument",
+          "reasonFrom": "Temperance Movement"
         }
       },
       {
