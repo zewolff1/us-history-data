@@ -287,29 +287,30 @@
         "group": "Life in the Camps"
       },
       {
-        "name": "Examples of Resistance",
-        "question": "Groups throughout history have resisted discrimination and unfair laws. What examples of Resistance can you think of in history?",
-        "skills": [
-          "Writing Clarity"
-        ],
-        "skill": "Writing Clarity",
-        "group": "Resistance"
-      },
-      {
         "name": "Resistance",
-        "question": "How would you define resistance?",
-        "showAnswersOf": "Groups throughout history have resisted discrimination and unfair laws. What examples of Resistance can you think of in history?",
-        "qterm": {
-          "name": "Resistance",
-          "create": true,
-          "category": "Topic",
-          "keyTerm": true
-        },
         "skills": [
           "Writing Clarity"
         ],
         "skill": "Writing Clarity",
-        "group": "Resistance"
+        "analysis": {
+          "oneAtATime": true,
+          "oneWord": "Question",
+          "fields": [
+            {
+              "prompt": "Groups throughout history have resisted discrimination and unfair laws. What examples of Resistance can you think of in history?"
+            },
+            {
+              "prompt": "How would you define resistance?",
+              "qterm": {
+                "name": "Resistance",
+                "create": true,
+                "category": "Topic",
+                "keyTerm": true
+              },
+              "showAnswersOf": "Groups throughout history have resisted discrimination and unfair laws. What examples of Resistance can you think of in history?"
+            }
+          ]
+        }
       },
       {
         "name": "Legal Challenges To Incarceration",
