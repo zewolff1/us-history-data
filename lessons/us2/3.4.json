@@ -257,7 +257,8 @@
           "calls": [
             "What role did Alcohol play in American society?",
             "What problems did Alcohol cause?"
-          ]
+          ],
+          "noOrganizer": true
         }
       },
       {
@@ -276,7 +277,8 @@
           "tag": true,
           "single": true,
           "callLabel": "Cause",
-          "calls": []
+          "calls": [],
+          "noOrganizer": true
         }
       },
       {
