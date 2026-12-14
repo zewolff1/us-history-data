@@ -441,19 +441,6 @@
               ]
             },
             {
-              "prompt": "Which type of source is this passage most like, and what does that tell you about it?",
-              "choices": [
-                "A secondary source, written later to summarize and explain events, so it gives an overview rather than one person's experience.",
-                "A primary source, written by someone who lived through the crash, so it shows one person's feelings.",
-                "A political cartoon, which uses symbols to argue for a side.",
-                "A diary entry, which records private thoughts as events happen."
-              ],
-              "correct": "A secondary source, written later to summarize and explain events, so it gives an overview rather than one person's experience.",
-              "paragraphs": [
-                4
-              ]
-            },
-            {
               "id": "Label the causes: Stock Market Crash",
               "prompt": "Click sentences that show a cause of the Great Depression, then label each one.",
               "pickSentences": {
@@ -480,6 +467,31 @@
         }
       },
       {
+        "name": "Stock Market Crash: Source",
+        "sources": [
+          "The Stock Market Crash"
+        ],
+        "group": "The Economy",
+        "analysis": {
+          "together": true,
+          "fields": [
+            {
+              "prompt": "Which type of source is this passage most like, and what does that tell you about it?",
+              "choices": [
+                "A secondary source, written later to summarize and explain events, so it gives an overview rather than one person's experience.",
+                "A primary source, written by someone who lived through the crash, so it shows one person's feelings.",
+                "A political cartoon, which uses symbols to argue for a side.",
+                "A diary entry, which records private thoughts as events happen."
+              ],
+              "correct": "A secondary source, written later to summarize and explain events, so it gives an overview rather than one person's experience.",
+              "paragraphs": [
+                4
+              ]
+            }
+          ]
+        }
+      },
+      {
         "name": "The Dust Bowl",
         "sources": [
           "The Dust Bowl",
@@ -497,26 +509,6 @@
                 "It explains how the federal government responded."
               ],
               "correct": "It shows exactly which region and conditions the name refers to."
-            },
-            {
-              "prompt": "Which statement best expresses the central idea of this passage?",
-              "choices": [
-                "Drought and dust storms ruined farms across the Plains, worsening the Great Depression and forcing many families to leave.",
-                "Texas and Nebraska had the worst weather in American history.",
-                "Livestock were harmed more than people during the Dust Bowl.",
-                "The Dust Bowl ended the Great Depression."
-              ],
-              "correct": "Drought and dust storms ruined farms across the Plains, worsening the Great Depression and forcing many families to leave."
-            },
-            {
-              "prompt": "Who is most likely the intended audience of this passage?",
-              "choices": [
-                "Students learning about the Great Depression",
-                "Farmers deciding whether to leave Texas in 1935",
-                "Scientists studying soil chemistry",
-                "Officials writing 1930s drought relief laws"
-              ],
-              "correct": "Students learning about the Great Depression"
             },
             {
               "id": "Label the causes: The Dust Bowl",
@@ -539,6 +531,68 @@
             }
           ],
           "together": true
+        }
+      },
+      {
+        "name": "The Dust Bowl: Central Idea",
+        "sources": [
+          "The Dust Bowl"
+        ],
+        "group": "The Environment",
+        "analysis": {
+          "together": true,
+          "fields": [
+            {
+              "prompt": "Which statement best expresses the central idea of this passage?",
+              "choices": [
+                "Drought and dust storms ruined farms across the Plains, worsening the Great Depression and forcing many families to leave.",
+                "Texas and Nebraska had the worst weather in American history.",
+                "Livestock were harmed more than people during the Dust Bowl.",
+                "The Dust Bowl ended the Great Depression."
+              ],
+              "correct": "Drought and dust storms ruined farms across the Plains, worsening the Great Depression and forcing many families to leave."
+            }
+          ]
+        }
+      },
+      {
+        "name": "The Dust Bowl: Audience",
+        "sources": [
+          "The Dust Bowl"
+        ],
+        "group": "The Environment",
+        "analysis": {
+          "together": true,
+          "fields": [
+            {
+              "prompt": "Who is most likely the intended audience of this passage?",
+              "choices": [
+                "Students learning about the Great Depression",
+                "Farmers deciding whether to leave Texas in 1935",
+                "Scientists studying soil chemistry",
+                "Officials writing 1930s drought relief laws"
+              ],
+              "correct": "Students learning about the Great Depression"
+            }
+          ]
+        }
+      },
+      {
+        "name": "My Causes Organizer",
+        "group": "Causes",
+        "causeOrganizer": {
+          "ids": [
+            "Label the causes: Credit Crisis",
+            "Label the causes: An Unbalanced Economy",
+            "Label the causes: Buying on a Margin",
+            "Label the causes: Stock Market Crash",
+            "Label the causes: The Dust Bowl"
+          ],
+          "labels": [
+            "Economic Causes",
+            "Government Causes",
+            "Environmental Causes"
+          ]
         }
       }
     ]
