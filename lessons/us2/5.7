@@ -133,10 +133,18 @@
           "together": true,
           "fields": [
             {
+              "id": "Source #1: Summarized What happened in 2-3 sentences.",
               "prompt": "Summarized What happened in 2-3 sentences."
             },
             {
-              "prompt": "Describe in a word what the battle was like."
+              "id": "Source #1: Describe in a word what the battle was like.",
+              "prompt": "Describe in a word what the battle was like.",
+              "words": true
+            },
+            {
+              "id": "Source #1: Soldiers felt",
+              "prompt": "Soldiers felt",
+              "felt": "Soldiers felt"
             }
           ]
         }
@@ -150,10 +158,18 @@
           "together": true,
           "fields": [
             {
+              "id": "Source #2: Summarized What happened in 2-3 sentences.",
               "prompt": "Summarized What happened in 2-3 sentences."
             },
             {
-              "prompt": "Describe in a word what the battle was like."
+              "id": "Source #2: Describe in a word what the battle was like.",
+              "prompt": "Describe in a word what the battle was like.",
+              "words": true
+            },
+            {
+              "id": "Source #2: Soldiers felt",
+              "prompt": "Soldiers felt",
+              "felt": "Soldiers felt"
             }
           ]
         }
@@ -167,10 +183,18 @@
           "together": true,
           "fields": [
             {
+              "id": "Source #3: Summarized What happened in 2-3 sentences.",
               "prompt": "Summarized What happened in 2-3 sentences."
             },
             {
-              "prompt": "Describe in a word what the battle was like."
+              "id": "Source #3: Describe in a word what the battle was like.",
+              "prompt": "Describe in a word what the battle was like.",
+              "words": true
+            },
+            {
+              "id": "Source #3: Soldiers felt",
+              "prompt": "Soldiers felt",
+              "felt": "Soldiers felt"
             }
           ]
         }
@@ -187,6 +211,11 @@
               "prompt": "Describe in a word what the battle was like.",
               "tagFiles": true,
               "recallLabel": "Your words"
+            },
+            {
+              "id": "Archival Images: Soldiers felt",
+              "prompt": "Soldiers felt",
+              "felt": "Soldiers felt"
             }
           ]
         }
@@ -199,7 +228,84 @@
         "analysis": {
           "fields": [
             {
-              "prompt": "Describe in a word what the battle was like."
+              "id": "Saving Private Ryan Beach Landing: Describe in a word what the battle was like.",
+              "prompt": "Describe in a word what the battle was like.",
+              "words": true
+            },
+            {
+              "id": "Saving Private Ryan Beach Landing: Soldiers felt",
+              "prompt": "Soldiers felt",
+              "felt": "Soldiers felt"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Words Organizer",
+        "causeOrganizer": {
+          "ids": [
+            "Source #1: Describe in a word what the battle was like.",
+            "Source #2: Describe in a word what the battle was like.",
+            "Source #3: Describe in a word what the battle was like.",
+            "One word for each image",
+            "Saving Private Ryan Beach Landing: Describe in a word what the battle was like.",
+            "Source #1: Soldiers felt",
+            "Source #2: Soldiers felt",
+            "Source #3: Soldiers felt",
+            "Archival Images: Soldiers felt",
+            "Saving Private Ryan Beach Landing: Soldiers felt"
+          ],
+          "words": [
+            {
+              "title": "Describe in a word what the battle was like.",
+              "from": [
+                {
+                  "id": "Source #1: Describe in a word what the battle was like.",
+                  "source": "Source #1"
+                },
+                {
+                  "id": "Source #2: Describe in a word what the battle was like.",
+                  "source": "Source #2"
+                },
+                {
+                  "id": "Source #3: Describe in a word what the battle was like.",
+                  "source": "Source #3"
+                },
+                {
+                  "id": "One word for each image",
+                  "source": "Archival Images",
+                  "images": "Archival Images"
+                },
+                {
+                  "id": "Saving Private Ryan Beach Landing: Describe in a word what the battle was like.",
+                  "source": "Saving Private Ryan Beach Landing"
+                }
+              ]
+            },
+            {
+              "title": "Soldiers felt",
+              "from": [
+                {
+                  "id": "Source #1: Soldiers felt",
+                  "source": "Source #1"
+                },
+                {
+                  "id": "Source #2: Soldiers felt",
+                  "source": "Source #2"
+                },
+                {
+                  "id": "Source #3: Soldiers felt",
+                  "source": "Source #3"
+                },
+                {
+                  "id": "Archival Images: Soldiers felt",
+                  "source": "Archival Images"
+                },
+                {
+                  "id": "Saving Private Ryan Beach Landing: Soldiers felt",
+                  "source": "Saving Private Ryan Beach Landing"
+                }
+              ]
             }
           ]
         }
