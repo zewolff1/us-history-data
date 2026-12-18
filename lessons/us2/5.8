@@ -134,7 +134,27 @@
           "Letter To The Editor",
           "Double Victory",
           "The American Soldier in World War II: Attitudes of Negroes"
-        ]
+        ],
+        "analysis": {
+          "fields": [
+            {
+              "id": "Label: Letter To The Editor",
+              "prompt": "How did your group face discrimination? How did they contribute to the war?",
+              "pickSentences": {
+                "min": 1,
+                "labels": [
+                  "Discrimination",
+                  "Contributions to the War Effort"
+                ]
+              }
+            },
+            {
+              "id": "Why: Letter To The Editor",
+              "prompt": "Why do you think they contributed to the war despite the discrimination they faced?"
+            }
+          ],
+          "together": true
+        }
       },
       {
         "name": "Women in the War",
@@ -153,6 +173,10 @@
                   "Contributions to the War Effort"
                 ]
               }
+            },
+            {
+              "id": "Why: Women in the War",
+              "prompt": "Why do you think they contributed to the war despite the discrimination they faced?"
             }
           ],
           "together": true
@@ -182,6 +206,10 @@
               "prompt": "How did your group face discrimination? How did they contribute to the war?",
               "tagFiles": true,
               "recallLabel": "Your words"
+            },
+            {
+              "id": "Why: Puerto Ricans in the War",
+              "prompt": "Why do you think they contributed to the war despite the discrimination they faced?"
             }
           ],
           "together": true
@@ -211,6 +239,10 @@
               "prompt": "How did your group face discrimination? How did they contribute to the war?",
               "tagFiles": true,
               "recallLabel": "Your words"
+            },
+            {
+              "id": "Why: Navajo Code Talkers",
+              "prompt": "Why do you think they contributed to the war despite the discrimination they faced?"
             }
           ],
           "together": true
@@ -240,9 +272,59 @@
               "prompt": "How did your group face discrimination? How did they contribute to the war?",
               "tagFiles": true,
               "recallLabel": "Your words"
+            },
+            {
+              "id": "Why: Tuskegee Airmen",
+              "prompt": "Why do you think they contributed to the war despite the discrimination they faced?"
             }
           ],
           "together": true
+        }
+      },
+      {
+        "name": "Organizer",
+        "analysis": {
+          "table": {
+            "rowHead": "Group",
+            "rowLabels": [
+              "Letter To The Editor",
+              "Women in the War",
+              "Puerto Ricans in the War",
+              "Navajo Code Talkers",
+              "Tuskegee Airmen"
+            ],
+            "columns": [
+              "How did your group face discrimination?",
+              "How did they contribute to the war?",
+              "Why do you think they contributed to the war despite the discrimination they faced?"
+            ],
+            "labels": [
+              "Discrimination",
+              "Contributions to the War Effort"
+            ],
+            "from": [
+              {
+                "id": "Label: Letter To The Editor",
+                "why": "Why: Letter To The Editor"
+              },
+              {
+                "id": "Label: Women in the War",
+                "why": "Why: Women in the War"
+              },
+              {
+                "id": "Label: Puerto Ricans in the War",
+                "why": "Why: Puerto Ricans in the War"
+              },
+              {
+                "id": "Label: Navajo Code Talkers",
+                "why": "Why: Navajo Code Talkers"
+              },
+              {
+                "id": "Label: Tuskegee Airmen",
+                "why": "Why: Tuskegee Airmen"
+              }
+            ]
+          }
         }
       }
     ]
