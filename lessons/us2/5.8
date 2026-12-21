@@ -150,8 +150,21 @@
         "analysis": {
           "fields": [
             {
-              "id": "Letter To The Editor: 1",
-              "prompt": "What words or phrases stand out to you? Why do these words/phrases catch your attention?",
+              "id": "Letter To The Editor: Words",
+              "prompt": "What words or phrases stand out to you?",
+              "tab": "Letter To The Editor",
+              "source": "Letter To The Editor",
+              "sources": [
+                "Letter To The Editor"
+              ],
+              "pickSentences": {
+                "min": 1,
+                "grain": "words"
+              }
+            },
+            {
+              "id": "Letter To The Editor: Why",
+              "prompt": "Why do these words/phrases catch your attention?",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
               "sources": [
@@ -159,8 +172,49 @@
               ]
             },
             {
-              "id": "Letter To The Editor: 2",
-              "prompt": "Identify the date and origin of the document (e.g., When and where was it created? Who created it? Who was the target audience? How was the source produced?). How do you think these features affect the attitudes that Thompson expresses?",
+              "id": "Letter To The Editor: When and where",
+              "prompt": "When and where was it created?",
+              "tab": "Letter To The Editor",
+              "source": "Letter To The Editor",
+              "sources": [
+                "Letter To The Editor"
+              ],
+              "label": "Identify the date and origin of the document",
+              "rows": 2
+            },
+            {
+              "id": "Letter To The Editor: Who",
+              "prompt": "Who created it?",
+              "tab": "Letter To The Editor",
+              "source": "Letter To The Editor",
+              "sources": [
+                "Letter To The Editor"
+              ],
+              "rows": 2
+            },
+            {
+              "id": "Letter To The Editor: Audience",
+              "prompt": "Who was the target audience?",
+              "tab": "Letter To The Editor",
+              "source": "Letter To The Editor",
+              "sources": [
+                "Letter To The Editor"
+              ],
+              "rows": 2
+            },
+            {
+              "id": "Letter To The Editor: Produced",
+              "prompt": "How was the source produced?",
+              "tab": "Letter To The Editor",
+              "source": "Letter To The Editor",
+              "sources": [
+                "Letter To The Editor"
+              ],
+              "rows": 2
+            },
+            {
+              "id": "Letter To The Editor: Features",
+              "prompt": "How do you think these features affect the attitudes that Thompson expresses?",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
               "sources": [
@@ -168,34 +222,73 @@
               ]
             },
             {
-              "id": "Letter To The Editor: 3",
-              "prompt": "What do you think Thompson means when he asks whether he should sacrifice his life to “live half American” (Paragraph 3)? Would you sacrifice your life to “live half American”?",
+              "id": "Letter To The Editor: Half American",
+              "prompt": "What do you think Thompson means when he asks whether he should sacrifice his life to “live half American” (Paragraph 3)?",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
               "sources": [
                 "Letter To The Editor"
+              ],
+              "paragraphs": [
+                6
+              ],
+              "choices": [
+                "He feels he is being asked to risk his life for a country that does not treat him as a full citizen",
+                "He thinks Black soldiers should only be half as involved in the war effort",
+                "He is saying that he is only half as loyal as other Americans",
+                "He is saying that he would rather live in another country"
+              ],
+              "correct": "He feels he is being asked to risk his life for a country that does not treat him as a full citizen"
+            },
+            {
+              "id": "Letter To The Editor: Sacrifice",
+              "prompt": "Would you sacrifice your life to “live half American”?",
+              "tab": "Letter To The Editor",
+              "source": "Letter To The Editor",
+              "sources": [
+                "Letter To The Editor"
+              ],
+              "paragraphs": [
+                6
               ]
             },
             {
-              "id": "Letter To The Editor: 4",
+              "id": "Letter To The Editor: Double victory",
               "prompt": "What does Thompson mean by “double victory” (Paragraph 6)?",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
               "sources": [
                 "Letter To The Editor"
-              ]
+              ],
+              "paragraphs": [
+                9
+              ],
+              "choices": [
+                "Victory over enemies abroad and victory over prejudice at home",
+                "Victory in the war twice as fast",
+                "A victory in Europe and a victory in Asia",
+                "Victory for the Army and victory for the Navy"
+              ],
+              "correct": "Victory over enemies abroad and victory over prejudice at home"
             },
             {
-              "id": "Letter To The Editor: 5",
+              "id": "Letter To The Editor: Main argument",
               "prompt": "What is the main argument that Thompson is making about the role African Americans should play in the war effort?",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
               "sources": [
                 "Letter To The Editor"
-              ]
+              ],
+              "choices": [
+                "African Americans should support the war effort while also continuing to fight for equal rights at home",
+                "African Americans should refuse to fight until they receive full citizenship rights",
+                "African Americans should focus only on winning the war and wait to deal with discrimination",
+                "African Americans should leave the United States after the war"
+              ],
+              "correct": "African Americans should support the war effort while also continuing to fight for equal rights at home"
             },
             {
-              "id": "Letter To The Editor: 6",
+              "id": "Letter To The Editor: Support",
               "prompt": "How does he support this argument? Here you may choose to discuss the reasons and evidence he provides and/or how the language, style, or structure of his letter supports his purpose.",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
@@ -204,7 +297,7 @@
               ]
             },
             {
-              "id": "Letter To The Editor: 7",
+              "id": "Letter To The Editor: Position",
               "prompt": "If you were in Thompson’s position, what would you have said to your fellow African Americans about the role they should play in the war effort? Why would you choose to deliver this message?",
               "tab": "Letter To The Editor",
               "source": "Letter To The Editor",
@@ -387,7 +480,9 @@
           "pages": [
             [
               0,
-              1,
+              1
+            ],
+            [
               2,
               3,
               4,
@@ -396,30 +491,46 @@
             ],
             [
               7,
-              8,
-              9,
-              10,
+              8
+            ],
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
               11
             ],
             [
-              12,
+              12
+            ],
+            [
               13,
               14,
-              15
+              15,
+              16,
+              17
             ],
             [
-              16,
-              17,
               18,
               19,
-              20
+              20,
+              21
             ],
             [
-              21,
               22,
               23,
               24,
-              25
+              25,
+              26
+            ],
+            [
+              27,
+              28,
+              29,
+              30,
+              31
             ]
           ]
         }
